@@ -9,7 +9,7 @@ COPY . .
 USER ${CONTAINER_DEFAULT_USER}
 
 # Runtime stage
-FROM registry.access.redhat.com/hi/python:3.12-fips@sha256:ba10e6e0306f6e1f09c08aaebf256b350f21d26e0c1c5521b2152a3331601188
+FROM registry.access.redhat.com/hi/python:3.12-fips@sha256:4c240030e6b9c6190972124aac30dcd15c27203fe7fcd7fcf4d88dd1f8fdc059
 
 LABEL name="turnpike" \
       summary="Red Hat Insights Turnpike Authentication Gateway" \

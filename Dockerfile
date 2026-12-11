@@ -1,5 +1,5 @@
 # Build stage
-FROM registry.access.redhat.com/hi/python:3.12-fips-builder@sha256:d3137bf6fecb918b5959b0247c3e919630df707f34caa1556f1e7d9a83a90f4e AS builder
+FROM registry.access.redhat.com/hi/python:3.12-fips-builder@sha256:2675276c5934a80dfcad8043236a667faf08c9bf5c83d7391833ede3c0dad6fe AS builder
 USER root
 RUN dnf install -y xmlsec1 xmlsec1-openssl openssl && dnf clean all
 WORKDIR /usr/src/app

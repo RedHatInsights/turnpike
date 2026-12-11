@@ -1,5 +1,5 @@
 # Build stage
-FROM registry.access.redhat.com/hi/python:3.12-fips-builder@sha256:d3137bf6fecb918b5959b0247c3e919630df707f34caa1556f1e7d9a83a90f4e AS builder
+FROM registry.access.redhat.com/hi/python:3.15-fips-builder@sha256:9021762a6ad60161e5e076fdb43bedb68e59f1044ddc631965426c3a807f3afc AS builder
 USER root
 RUN dnf install -y xmlsec1 xmlsec1-openssl openssl && dnf clean all
 WORKDIR /usr/src/app
@@ -9,7 +9,7 @@ COPY . .
 USER ${CONTAINER_DEFAULT_USER}
 
 # Runtime stage
-FROM registry.access.redhat.com/hi/python:3.12-fips@sha256:4c240030e6b9c6190972124aac30dcd15c27203fe7fcd7fcf4d88dd1f8fdc059
+FROM registry.access.redhat.com/hi/python:3.15-fips@sha256:bf0c0ae7c109251ed12e83e175abe155047a6873158bdb00212a9b3633d5edae
 
 LABEL name="turnpike" \
       summary="Red Hat Insights Turnpike Authentication Gateway" \

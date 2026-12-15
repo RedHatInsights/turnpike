@@ -6,7 +6,7 @@ verify_ssl = true
 [dev-packages]
 pytest = "==9.2.0"
 pre-commit = "==4.7.0"
-black = "==26.10.1"
+black = "==26.12.0"
 mock = "*"
 mypy = "==2.4.1"
 types-pyyaml = "==6.0.12.20261122"

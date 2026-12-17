@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips-builder@sha256:cc593839c02ffdc895e0a800d8bb90bf74da05211d291f784e291a041511bd6f
+FROM registry.access.redhat.com/hi/core-runtime:2.43-openssl-fips-builder@sha256:eb26b0a683fd7bbb6105ca9ad7e041b043b2d8496084e46e60af5eaf9fed440c
 
 LABEL name="turnpike-nginx-prometheus" \
       summary="Red Hat Insights Turnpike Nginx Prometheus Exporter" \
